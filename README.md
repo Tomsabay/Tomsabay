@@ -1,26 +1,18 @@
-# Shaofeng Zhao (`@Tomsabay`)
+# Shaofeng Zhao (@Tomsabay)
 
-Applied AI & Full-Stack Engineer — **Go · TypeScript / Next.js · Python · SwiftUI (iOS) · Deterministic Multi-Agent Systems**
+Builder of real-time quant/prediction-market radars, pure-Python parametric 3D CAD engines, hardware MCP servers, and AI agent tools.
 
-Backend Software Engineer at Baidu Wenku (Go/Java commercialization, payments, and Agent systems), shipping production AI products, deterministic evaluation harnesses, and industrial simulation automation.
+## Live Products & Open-Source Tools
 
----
-
-### Shipped Products & Open Source
-
-| Project | What It Does | Status |
+| Project | What It Does | Live / Repo |
 |---|---|---|
-| **[StyleFuse v2](https://stylefuse.top/)** | 6-Agent closed-loop academic polishing & target-journal style alignment SaaS with deterministic De-AI audit, Canvas sentence-level diff, and `.docx` export | Live in production (featured in `1c7/chinese-independent-developer` 62k★ & `xx025/carrot` 17k★) |
-| **[abaqus_agent](https://github.com/Tomsabay/abaqus_agent)** | Local simulation QA, physics-contract regression & Reflexion automation framework for Abaqus FEA (`AGPL-3.0` + commercial licence) | **29★ · 10 forks** |
-| **[academic-deai-audit](https://github.com/Tomsabay/academic-deai-audit)** | Zero-dependency Python CLI + Claude Code / Codex Skill for CN/EN academic De-AI auditing and rewrite guardrails (`.docx`/`.tex`/`.md`) | Open-source (MIT) |
-| **[sous-labs/songe#179](https://github.com/sous-labs/songe/pull/179)** | Merged core PR (`12/12` CI passing) into Sous Labs' `songe` | Merged to `main` |
+| **FundingArb & Polymarket Live Radar** | Zero-dependency 5-exchange perpetual funding-rate arbitrage (Hyperliquid / Binance / Bybit / Gate / Bitget, 3,900+ quotes) + Polymarket Top-30 odds + MCP Server + Apify PPE Actor | [Live Radar](https://stylefuse.top/arb/) · [GitHub](https://github.com/Tomsabay/funding-arb-radar) |
+| **SnapSTL Studio** | Browser parametric 3D printable `.STL` generator (100% watertight 2-manifold pure-Python CSG — Gridfinity, Bambu AMS desiccant pod, desk cable comb, vertical stand) | [Live 3D Generator](https://stylefuse.top/stl/) · [GitHub](https://github.com/Tomsabay/snapstl-studio) |
+| **bambu-lan-mcp** | Zero-dependency local LAN MCP stdio server & CLI for Bambu Lab P1S/X1C/A1 (MQTT/TLS telemetry, chamber camera JPEG, offline `.gcode.3mf` preflight) | [GitHub](https://github.com/Tomsabay/bambu-lan-mcp) |
+| **abaqus_agent** *(29★ · 10 Forks)* | Autonomous Reflexion + RAG engineering agent for Abaqus FEA (`AGPL-3.0` + commercial license) | [GitHub](https://github.com/Tomsabay/abaqus_agent) |
+| **academic-deai-audit** | Zero-dependency deterministic De-AI prose auditor CLI & Claude/Codex Skill | [GitHub](https://github.com/Tomsabay/academic-deai-audit) |
+| **StyleFuse v2** | 6-Agent academic style-fusion writing studio | [stylefuse.top](https://stylefuse.top) |
 
----
-
-### Available for Fast Remote Engineering & AI Agent Sprints
-
-- **AI Agent & Evaluation Harnesses**: Multi-agent workflows, deterministic guardrails, RAG + LoRA post-training pipelines, industrial CAD/CAE automation (Abaqus / SolidWorks / Python scripting)
-- **Full-Stack Web & iOS Delivery**: Go / Next.js / TypeScript SaaS, payment/billing systems, SwiftUI iOS apps, automated AI video pipelines
-- **Portfolio & Live Demos**: [Shaofeng Studio (`47.76.51.218/studio/`)](http://47.76.51.218/studio/)
-- **Resume (1-page PDF)**: [Shaofeng_Zhao_Applied_AI_Engineer_Resume.pdf](http://47.76.51.218/studio/Shaofeng_Zhao_Applied_AI_Engineer_Resume.pdf)
-- **Contact**: `zhaoshaofeng892@gmail.com` · `stylefuse@163.com`
+## Contact
+- Email: `zhaoshaofeng892@gmail.com`
+- Services & Custom Demos: [Studio Storefront](http://47.76.51.218/studio/)
