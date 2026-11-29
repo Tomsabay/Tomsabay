@@ -1,19 +1,24 @@
-# Shaofeng Zhao (@Tomsabay)
+# Shaofeng Zhao (`Tomsabay`)
 
-**Production Multi-Agent Systems Architect · CAE/FEA Automation · Parametric 3D CAD · Real-Time Quant Radars**
+**Multi-Agent Systems Architect · CAE/FEA Simulation DevOps · Quantitative Backtest Guardrails · iOS/Swift & Full-Stack**
 
-- 🧠 **Multi-Agent Architecture Consulting & MVP Builds** *(97.7% fast-path localization · 100% verbatim-verified citations across 38 polyglot repos)*: 👉 **[Interactive Self-Diagnoser & Booking (中文)](https://stylefuse.top/agent-audit/)**
-- 📧 Direct Inquiries (Architecture Audits / Custom Multi-Agent or Abaqus CAE Pipelines): `zhaoshaofeng892@gmail.com`
+I build deterministic, zero-hallucination **neuro-symbolic verification layers** and local-first **MCP / Agent Skills** for production engineering systems.
 
 ---
 
-## Flagship Open-Source Projects & Live Demos
+### Flagship Open-Source Projects & Live Demos
 
-| Project | Highlights | Live Demo / Repo |
+| Project | What It Solves | Live Interactive Tool / Instant Buy |
 |---|---|---|
-| **[Abaqus Agent v3.0](https://github.com/Tomsabay/abaqus_agent)** *(29★ · 10 Forks · Featured in `awesome-ai-for-science`)* | **"FSD for FEA"**: Arbitrary `.step` CAD auto-simulation, multi-round non-convergence self-healer, deterministic QA gates, interactive 3D ODB stress viewer & MCP server (`2,239` tests, AGPL-3.0 + Commercial License) | [▶ Live 3D Playground](https://tomsabay.github.io/abaqus_agent/) · [v3.0.0 Release](https://github.com/Tomsabay/abaqus_agent/releases/tag/v3.0.0) |
-| **[DIALECTIC Agent Kit](https://github.com/Tomsabay/dialectic-agent-kit)** *(MIT · Zero-Dep Python)* | Neuro-symbolic multi-agent guardrails: 0-token `±4`-line verbatim citation verifier, `≤25`-line consensus fast-path router + stack lock, Git anti-leakage & prompt case-leakage CI guardrails | [GitHub](https://github.com/Tomsabay/dialectic-agent-kit) · [Audit & Consulting](https://stylefuse.top/agent-audit/) |
-| **[MoonBit SnapSTL](https://github.com/Tomsabay/moonbit-snapstl)** *(Apache-2.0 · MoonBit 1.0)* | Pure MoonBit zero-dependency watertight 2-manifold Cartesian-CSG 3D STL kernel (`34/34` tests, 3-OS CI, Wasm/JS zero-backend browser export) | [▶ Live Browser STL Demo](https://stylefuse.top/stl/moonbit/) · [GitHub](https://github.com/Tomsabay/moonbit-snapstl) |
-| **[FundingArb & Polymarket Live Radar](https://github.com/Tomsabay/funding-arb-radar)** *(MIT · Zero-Dep Python)* | Real-time 5-exchange perpetual funding-rate arbitrage (3,900+ quotes across Hyperliquid/Binance/Bybit/Gate/Bitget) + Polymarket Top-30 odds + MCP Server + HTTP 402 API | [▶ Live Radar](https://stylefuse.top/arb/) · [GitHub](https://github.com/Tomsabay/funding-arb-radar) |
-| **[SnapSTL Studio](https://github.com/Tomsabay/snapstl-studio)** *(MIT)* | Browser parametric 3D printable `.STL` generator (8 FDM models: Gridfinity, Bambu AMS desiccant pod, SKÅDIS, Mac mini M4 under-desk mount, Thunderbolt SSD dock) | [▶ Live 3D Generator](https://stylefuse.top/stl/) · [GitHub](https://github.com/Tomsabay/snapstl-studio) |
-| **[bambu-lan-mcp](https://github.com/Tomsabay/bambu-lan-mcp)** | Zero-dependency local LAN MCP stdio server & CLI for Bambu Lab P1S/X1C/A1 | [GitHub](https://github.com/Tomsabay/bambu-lan-mcp) |
+| **[`Tomsabay/abaqus_agent`](https://github.com/Tomsabay/abaqus_agent)** (`v3.0`, AGPL-3.0 + Commercial) | Autonomous Abaqus FEA workbench & MCP server: arbitrary `.step` CAD auto-simulation, standalone 3D ODB stress HTML, multi-round non-convergence self-healer, silent-failure `.inp/.py` guard | [Zero-Install 3D Playground](https://tomsabay.github.io/abaqus_agent/) · [Online `.inp/.msg` Preflight & Enterprise Pilot](https://stylefuse.top/abaqus-pro/) |
+| **[`Tomsabay/dialectic-agent-kit`](https://github.com/Tomsabay/dialectic-agent-kit)** (`v0.2.0`, MIT + `SKILL.md`) | Deterministic guardrails for multi-agent debugging & code review (battle-tested on 505 production bugs): verbatim `±4`-line citation verifier, consensus fast-path router, Git ancestry leakage linter | [Multi-Agent Architecture Self-Diagnostic & Audit](https://stylefuse.top/agent-audit/) · [Alipay SkillPay ¥9.90](https://skillpay.alipay.com/shelf/product?productId=P0806000215821047&merchantId=2088522331444507) |
+| **[`Tomsabay/quant-backtest-guard`](https://github.com/Tomsabay/quant-backtest-guard)** (`v0.1.0`, MIT + `SKILL.md`) | Zero-dependency Python AST linter catching 10 fatal A-share & US-stock backtest traps (`shift(-k)`, `bfill`, full-sample scaler leakage, missing T+1/limit-up, zero friction, survivorship bias) in 20ms | [FundingArb & Polymarket Live Radar](https://stylefuse.top/arb/) · [Alipay SkillPay ¥19.90](https://skillpay.alipay.com/shelf/product?productId=P0806000215821153&merchantId=2088522331444507) |
+| **[`Tomsabay/moonbit-snapstl`](https://github.com/Tomsabay/moonbit-snapstl)** (Apache-2.0, MoonBit 1.0) | Mathematically watertight 2-manifold Cartesian-CSG & Binary STL kernel compiled to Wasm/JS/Native (`34/34` tests passing) | [Zero-Backend MoonBit Wasm Demo](https://stylefuse.top/stl/moonbit/) · [SnapSTL Studio](https://stylefuse.top/stl/) · [Alipay SkillPay ¥0.10](https://skillpay.alipay.com/shelf/product?productId=P0806000215825444&merchantId=2088522331444507) |
+| **Paper2PPTX** | 10-second academic/medical paper to editable 8-slide `.pptx` + speaker notes | [Online App](https://stylefuse.top/ppt/) · [Alipay SkillPay ¥4.90](https://skillpay.alipay.com/shelf/product?productId=P0806000215826751&merchantId=2088522331444507) |
+
+---
+
+### Consulting, Enterprise Pilots & Custom MCP/Agent Delivery
+- **Multi-Agent Architecture Review / Hallucination & Cost Audit**: <https://stylefuse.top/agent-audit/>
+- **Abaqus Automation / Non-Convergence Rescue / 7-Day Air-Gapped Enterprise Pilot**: <https://stylefuse.top/abaqus-pro/>
+- **Direct Contact**: `zhaoshaofeng892@gmail.com`
